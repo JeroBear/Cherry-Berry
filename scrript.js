@@ -13,25 +13,6 @@ Always yours,
 J
     `,
 
-    letter2: `
-My heart,
-
-Being with you feels like home.
-Every day with you is something I never take for granted.
-
-Love,
-J
-    `,
-
-    letter3: `
-My everything,
-
-Some letters are written with ink,
-others with love — this one is both.
-
-Forever,
-J
-    `
   };
 
   const modal = document.getElementById("modal");
