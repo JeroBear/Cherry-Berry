@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Letters I Wrote to You 💗</title>
+
+  <!-- Mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Floating petals -->
+<div class="floating-container"></div>
+
+<h1>Letters I Wrote to You 💕</h1>
+<p class="subtitle">A little archive of my love</p>
+
+<div class="timeline">
+  <div class="event" data-letter="letter1">
+    <span class="date">March 14, 2024</span>
+  </div>
+
+  <div class="event" data-letter="letter2">
+    <span class="date">June 2, 2024</span>
+  </div>
+
+  <div class="event" data-letter="letter3">
+    <span class="date">October 8, 2024</span>
+  </div>
+</div>
+
+<!-- Letter Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeLetter()">×</span>
+    <div id="letter-text" class="letter"></div>
+  </div>
+</div>
+
+<script src="scrript.js"></script>
+</body>
+</html>
