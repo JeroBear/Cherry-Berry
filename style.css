@@ -109,6 +109,15 @@ h1 {
   animation: fall linear infinite, sway ease-in-out infinite;
 }
 
+.modal-content {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.letter p {
+  margin-bottom: 1.2em;
+}
+
 @keyframes fall {
   to {
     transform: translateY(110vh) rotate(360deg);
