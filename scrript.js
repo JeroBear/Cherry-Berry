@@ -41,6 +41,47 @@ JeroBear
   Hoping to see you soon,
   Your Bf
     `,
+    letter3: `
+    Babe I will try to make you have the best year ever.
+    I will be on my best behaviour and improve on those little things
+    that make you annoyed. This is why I have them written now on the notes app.
+    
+    Moreover they are separated on short term and long term. 
+    All this is to make my New Year's resolution come true
+    which is to make you feel that you should spend this life together
+    with me.
+
+    I am also really sorry for making you be quite annoyed on me recently.
+    I will keep striving to be the ideal boyfriend to you and make
+    sure you are always happy with me and feel that you can depend and
+    lean on me as your boyfriend.
+    
+    I wish to become your source of happiness booboo and also want to
+    tell you that you are my everything and love you lots
+    MWAH!!!
+    `,
+    letter4: `
+    Hi baby, I hope this special day Jan 10 is wonderful for you.
+    I will do my best to make sure that is the case. This is in 
+    addition to the fact thay I will try to give you a lifetime full of happiness.
+
+    Also this is the first month of a new year we will spend together. 
+    This is our first change of a year, yay!!! so happy.
+
+    I want to tell you that it was really nice to spend new year's eve
+    in Vancouver with your family and see the city you grew up in.
+    Btw... when can I see your graduation dress??? and also you 
+    didn't let me see you wear your HS uniform... so sad.
+
+    However snowboarding with you was lots of fun and I could 
+    repeat it every year.
+
+    Babe... let's be happy and stay next to each other since I know as 
+    a fact that you Cherry Berry are my soulmate.
+
+    Love you lots
+      -JeroBear
+    `,
 
   };
 
